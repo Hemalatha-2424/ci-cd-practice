@@ -1,0 +1,16 @@
+name: Basic CI Pipeline
+on: [push]
+jobs:
+   hello-job:
+      runs-on: ubuntu-latest
+
+
+      steps:
+        - name: Checkout Code
+          uses: actions/checkout@v3
+
+        - name: Print Hello
+          run: echo "Hello! CI/CD pipeline is running."
+
+        -name: Show Directory List
+         run: ls-la
